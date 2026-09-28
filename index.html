@@ -1,0 +1,4027 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fff8f2">
+
+<title>Happy Birthday, Miss Princy Sahiba ✨</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+/* =====================================================
+   RESET
+===================================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    min-height:100vh;
+    overflow-x:hidden;
+    background:#fff8f2;
+    color:#352724;
+    font-family:"DM Sans",sans-serif;
+    -webkit-font-smoothing:antialiased;
+}
+
+body.modal-open{
+    overflow:hidden;
+}
+
+button{
+    font:inherit;
+}
+
+
+/* =====================================================
+   PAGE BACKGROUND
+===================================================== */
+
+.page-bg{
+    position:fixed;
+    inset:0;
+    z-index:-10;
+    pointer-events:none;
+
+    background:
+        radial-gradient(
+            circle at 12% 8%,
+            rgba(238,183,169,.24),
+            transparent 31%
+        ),
+        radial-gradient(
+            circle at 91% 35%,
+            rgba(207,187,220,.18),
+            transparent 30%
+        ),
+        radial-gradient(
+            circle at 27% 86%,
+            rgba(236,200,143,.16),
+            transparent 30%
+        ),
+        linear-gradient(
+            180deg,
+            #fffaf6 0%,
+            #fff5ef 48%,
+            #fff9f5 100%
+        );
+}
+
+.glow{
+    position:fixed;
+    border-radius:50%;
+    filter:blur(100px);
+    opacity:.15;
+    z-index:-8;
+    pointer-events:none;
+}
+
+.glow-one{
+    width:350px;
+    height:350px;
+    background:#e9a99b;
+    left:-170px;
+    top:15%;
+
+    animation:
+        glowFloatOne
+        14s
+        ease-in-out
+        infinite
+        alternate;
+}
+
+.glow-two{
+    width:380px;
+    height:380px;
+    background:#cbb6d8;
+    right:-190px;
+    top:48%;
+
+    animation:
+        glowFloatTwo
+        17s
+        ease-in-out
+        infinite
+        alternate;
+}
+
+@keyframes glowFloatOne{
+    from{
+        transform:translateY(-30px);
+    }
+
+    to{
+        transform:translate(50px,80px);
+    }
+}
+
+@keyframes glowFloatTwo{
+    from{
+        transform:translateY(30px);
+    }
+
+    to{
+        transform:translate(-30px,-80px);
+    }
+}
+
+
+/* =====================================================
+   BACKGROUND SPARKLES
+===================================================== */
+
+.sparkle-layer{
+    position:fixed;
+    inset:0;
+    overflow:hidden;
+    z-index:-3;
+    pointer-events:none;
+}
+
+.floating-spark{
+    position:absolute;
+    bottom:-30px;
+
+    color:#9b6757;
+    opacity:0;
+
+    font-size:10px;
+
+    animation:
+        floatingSpark
+        linear
+        infinite;
+}
+
+@keyframes floatingSpark{
+
+    0%{
+        transform:
+            translateY(0)
+            rotate(0deg);
+
+        opacity:0;
+    }
+
+    15%{
+        opacity:.25;
+    }
+
+    75%{
+        opacity:.16;
+    }
+
+    100%{
+        transform:
+            translateY(-115vh)
+            rotate(120deg);
+
+        opacity:0;
+    }
+}
+
+
+/* =====================================================
+   COMMON
+===================================================== */
+
+.wrapper{
+    width:min(100% - 38px,760px);
+    margin:auto;
+}
+
+
+/* =====================================================
+   OPENING BIRTHDAY MODAL
+===================================================== */
+
+.birthday-modal{
+    position:fixed;
+    inset:0;
+    z-index:99999;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    padding:22px;
+
+    background:
+        radial-gradient(
+            circle at 50% 20%,
+            rgba(225,164,146,.34),
+            transparent 34%
+        ),
+        radial-gradient(
+            circle at 12% 90%,
+            rgba(205,184,219,.22),
+            transparent 34%
+        ),
+        radial-gradient(
+            circle at 90% 80%,
+            rgba(235,197,145,.18),
+            transparent 30%
+        ),
+        linear-gradient(
+            145deg,
+            #fffaf6 0%,
+            #fff0e9 50%,
+            #fff9f5 100%
+        );
+
+    opacity:1;
+    visibility:visible;
+
+    transition:
+        opacity .65s ease,
+        visibility .65s ease;
+}
+
+.birthday-modal.hide{
+    opacity:0;
+    visibility:hidden;
+    pointer-events:none;
+}
+
+
+/* =====================================================
+   MODAL DECORATION
+===================================================== */
+
+.modal-glow{
+    position:absolute;
+    border-radius:50%;
+    filter:blur(70px);
+    pointer-events:none;
+}
+
+.modal-glow-one{
+    width:250px;
+    height:250px;
+
+    background:
+        rgba(224,157,139,.22);
+
+    top:-80px;
+    left:-80px;
+
+    animation:
+        modalGlowMove
+        7s
+        ease-in-out
+        infinite
+        alternate;
+}
+
+.modal-glow-two{
+    width:270px;
+    height:270px;
+
+    background:
+        rgba(198,175,215,.20);
+
+    right:-90px;
+    bottom:-100px;
+
+    animation:
+        modalGlowMove
+        8s
+        ease-in-out
+        infinite
+        alternate-reverse;
+}
+
+@keyframes modalGlowMove{
+
+    from{
+        transform:
+            translate(0,0)
+            scale(1);
+    }
+
+    to{
+        transform:
+            translate(30px,30px)
+            scale(1.12);
+    }
+}
+
+
+/* =====================================================
+   MODAL PARTICLES
+===================================================== */
+
+.birthday-particles{
+    position:absolute;
+    inset:0;
+
+    overflow:hidden;
+
+    pointer-events:none;
+}
+
+.opening-particle{
+    position:absolute;
+    top:-40px;
+
+    opacity:0;
+
+    animation:
+        openingParticleFall
+        linear
+        infinite;
+}
+
+@keyframes openingParticleFall{
+
+    0%{
+        opacity:0;
+
+        transform:
+            translateY(-20px)
+            rotate(0deg);
+    }
+
+    12%{
+        opacity:.7;
+    }
+
+    80%{
+        opacity:.45;
+    }
+
+    100%{
+        opacity:0;
+
+        transform:
+            translateY(110vh)
+            rotate(300deg);
+    }
+}
+
+
+/* =====================================================
+   BIRTHDAY CARD
+===================================================== */
+
+.birthday-card{
+    position:relative;
+
+    width:min(100%,480px);
+
+    padding:
+        44px
+        34px
+        31px;
+
+    text-align:center;
+
+    border:
+        1px solid
+        rgba(118,70,59,.16);
+
+    border-radius:30px;
+
+    background:
+        rgba(255,252,249,.92);
+
+    backdrop-filter:blur(22px);
+    -webkit-backdrop-filter:blur(22px);
+
+    box-shadow:
+        0 30px 80px
+        rgba(77,43,36,.17);
+
+    overflow:hidden;
+
+    opacity:0;
+
+    transform:
+        translateY(25px)
+        scale(.90);
+
+    animation:
+        birthdayCardIn
+        .9s
+        cubic-bezier(.16,1,.3,1)
+        .08s
+        forwards;
+}
+
+.birthday-card::before{
+    content:"";
+
+    position:absolute;
+
+    width:260px;
+    height:260px;
+
+    left:50%;
+    top:-185px;
+
+    transform:
+        translateX(-50%);
+
+    border-radius:50%;
+
+    background:
+        rgba(226,170,150,.20);
+
+    filter:blur(12px);
+
+    pointer-events:none;
+}
+
+@keyframes birthdayCardIn{
+
+    0%{
+        opacity:0;
+
+        transform:
+            translateY(30px)
+            scale(.88);
+    }
+
+    65%{
+        transform:
+            translateY(-5px)
+            scale(1.015);
+    }
+
+    100%{
+        opacity:1;
+
+        transform:
+            translateY(0)
+            scale(1);
+    }
+}
+
+
+/* =====================================================
+   MODAL CAKE + POPPERS
+===================================================== */
+
+.birthday-top-icons{
+    position:relative;
+    z-index:2;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    gap:21px;
+
+    margin-bottom:22px;
+}
+
+.cake-icon{
+    display:inline-block;
+
+    font-size:68px;
+
+    filter:
+        drop-shadow(
+            0 10px 12px
+            rgba(85,48,38,.14)
+        );
+
+    animation:
+        cakeBounce
+        2.1s
+        ease-in-out
+        infinite;
+}
+
+.party-left,
+.party-right{
+    display:inline-block;
+
+    font-size:34px;
+}
+
+.party-left{
+    animation:
+        partyLeft
+        1.8s
+        ease-in-out
+        infinite;
+}
+
+.party-right{
+    animation:
+        partyRight
+        1.8s
+        ease-in-out
+        infinite;
+}
+
+@keyframes cakeBounce{
+
+    0%,
+    100%{
+        transform:
+            translateY(0)
+            rotate(0deg);
+    }
+
+    50%{
+        transform:
+            translateY(-7px)
+            rotate(2deg);
+    }
+}
+
+@keyframes partyLeft{
+
+    0%,
+    100%{
+        transform:
+            rotate(-9deg)
+            scale(1);
+    }
+
+    50%{
+        transform:
+            rotate(-20deg)
+            scale(1.12);
+    }
+}
+
+@keyframes partyRight{
+
+    0%,
+    100%{
+        transform:
+            rotate(9deg)
+            scale(1);
+    }
+
+    50%{
+        transform:
+            rotate(20deg)
+            scale(1.12);
+    }
+}
+
+
+/* =====================================================
+   MODAL TEXT
+===================================================== */
+
+.birthday-mini-title{
+    margin-bottom:15px;
+
+    color:#845047;
+
+    font-size:9px;
+    font-weight:700;
+
+    letter-spacing:2.6px;
+
+    text-transform:uppercase;
+}
+
+.birthday-popup-title{
+    margin:0;
+
+    color:#2d201e;
+
+    font-family:
+        "Cormorant Garamond",
+        serif;
+
+    font-size:
+        clamp(
+            43px,
+            9vw,
+            63px
+        );
+
+    font-weight:700;
+
+    line-height:.96;
+
+    letter-spacing:-1px;
+}
+
+.birthday-popup-title span{
+    display:block;
+
+    margin-top:10px;
+
+    color:#914f46;
+
+    font-style:italic;
+
+    font-weight:600;
+}
+
+.birthday-divider{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    gap:11px;
+
+    margin:
+        27px
+        auto
+        22px;
+}
+
+.birthday-divider span{
+    width:55px;
+    height:1px;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            #a96e5b
+        );
+}
+
+.birthday-divider span:last-child{
+    background:
+        linear-gradient(
+            90deg,
+            #a96e5b,
+            transparent
+        );
+}
+
+.birthday-divider b{
+    color:#9a5c4d;
+
+    font-size:10px;
+
+    font-weight:400;
+}
+
+.birthday-popup-text{
+    color:#493430;
+
+    font-family:
+        "Cormorant Garamond",
+        serif;
+
+    font-size:
+        clamp(
+            20px,
+            4.5vw,
+            24px
+        );
+
+    font-weight:600;
+
+    line-height:1.5;
+}
+
+
+/* =====================================================
+   MODAL OK BUTTON
+===================================================== */
+
+.birthday-ok-btn{
+    position:relative;
+
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+
+    gap:10px;
+
+    min-width:170px;
+
+    margin-top:28px;
+
+    padding:
+        14px
+        29px;
+
+    border:0;
+
+    border-radius:999px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #81463e,
+            #a45f52
+        );
+
+    color:#fff;
+
+    font-size:12px;
+    font-weight:700;
+
+    letter-spacing:2px;
+
+    cursor:pointer;
+
+    box-shadow:
+        0 13px 32px
+        rgba(113,58,49,.25);
+
+    transition:
+        transform .25s ease,
+        box-shadow .25s ease;
+}
+
+.birthday-ok-btn:hover{
+    transform:
+        translateY(-3px);
+
+    box-shadow:
+        0 17px 38px
+        rgba(113,58,49,.30);
+}
+
+.birthday-ok-btn:active{
+    transform:
+        scale(.97);
+}
+
+.button-spark{
+    display:inline-block;
+
+    font-size:10px;
+
+    animation:
+        buttonSpark
+        1.7s
+        ease-in-out
+        infinite;
+}
+
+@keyframes buttonSpark{
+
+    50%{
+        transform:
+            rotate(90deg)
+            scale(1.4);
+    }
+}
+
+.birthday-bottom-text{
+    margin-top:15px;
+
+    color:#775650;
+
+    font-size:8px;
+    font-weight:600;
+
+    letter-spacing:1.8px;
+
+    text-transform:uppercase;
+}
+
+
+/* =====================================================
+   MODAL CLOSING
+===================================================== */
+
+.birthday-modal.closing
+.birthday-card{
+    animation:
+        birthdayCardOut
+        .48s
+        ease
+        forwards;
+}
+
+@keyframes birthdayCardOut{
+
+    to{
+        opacity:0;
+
+        transform:
+            translateY(-18px)
+            scale(.94);
+    }
+}
+
+
+/* =====================================================
+   MUSIC BUTTON
+===================================================== */
+
+.music-control{
+    position:fixed;
+
+    right:20px;
+    bottom:20px;
+
+    z-index:1000;
+
+    display:flex;
+    align-items:center;
+
+    gap:9px;
+
+    padding:10px 15px;
+
+    border:
+        1px solid
+        rgba(83,45,38,.18);
+
+    border-radius:999px;
+
+    background:
+        rgba(255,250,246,.94);
+
+    backdrop-filter:blur(15px);
+    -webkit-backdrop-filter:blur(15px);
+
+    box-shadow:
+        0 8px 35px
+        rgba(62,34,29,.15);
+
+    color:#673e37;
+
+    cursor:pointer;
+
+    transition:.3s ease;
+}
+
+.music-control:hover{
+    transform:
+        translateY(-3px);
+
+    box-shadow:
+        0 12px 38px
+        rgba(62,34,29,.20);
+}
+
+.music-icon{
+    width:29px;
+    height:29px;
+
+    display:grid;
+    place-items:center;
+
+    border-radius:50%;
+
+    background:#8e5147;
+
+    color:#fff;
+
+    font-size:12px;
+}
+
+.music-control.playing
+.music-icon{
+    animation:
+        musicPulse
+        2.2s
+        infinite;
+}
+
+.music-text{
+    font-size:10px;
+    font-weight:600;
+
+    letter-spacing:1.4px;
+
+    text-transform:uppercase;
+}
+
+@keyframes musicPulse{
+
+    50%{
+        box-shadow:
+            0 0 0 8px
+            rgba(142,81,71,.13);
+    }
+}
+
+
+/* =====================================================
+   HERO
+===================================================== */
+
+.hero{
+    min-height:100svh;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    padding:
+        80px
+        0
+        65px;
+
+    text-align:center;
+
+    position:relative;
+}
+
+.hero-inner{
+    width:100%;
+}
+
+.tiny-date{
+    margin-bottom:32px;
+
+    color:#754c44;
+
+    font-size:10px;
+    font-weight:600;
+
+    letter-spacing:4px;
+
+    text-transform:uppercase;
+
+    opacity:0;
+
+    animation:
+        heroFade
+        .7s
+        ease
+        .05s
+        forwards;
+}
+
+.hero-star{
+    margin-bottom:22px;
+
+    color:#a56752;
+
+    font-size:22px;
+
+    opacity:0;
+
+    animation:
+        heroStarIn
+        .75s
+        ease
+        .2s
+        forwards,
+        starGlow
+        2.8s
+        ease-in-out
+        1.2s
+        infinite;
+}
+
+.hero h1{
+    font-family:
+        "Cormorant Garamond",
+        serif;
+
+    font-size:
+        clamp(
+            54px,
+            10vw,
+            92px
+        );
+
+    font-weight:700;
+
+    line-height:.93;
+
+    letter-spacing:-2px;
+
+    color:#2d201e;
+
+    opacity:0;
+
+    transform:
+        translateY(24px);
+
+    animation:
+        heroTitle
+        .9s
+        cubic-bezier(.2,.8,.2,1)
+        .35s
+        forwards;
+}
+
+.hero h1 span{
+    display:block;
+
+    margin-top:8px;
+
+    color:#914f46;
+
+    font-style:italic;
+
+    font-weight:600;
+}
+
+@keyframes heroFade{
+
+    to{
+        opacity:1;
+    }
+}
+
+@keyframes heroTitle{
+
+    to{
+        opacity:1;
+
+        transform:
+            translateY(0);
+    }
+}
+
+@keyframes heroStarIn{
+
+    from{
+        opacity:0;
+
+        transform:
+            scale(.4)
+            rotate(-30deg);
+    }
+
+    to{
+        opacity:1;
+
+        transform:
+            scale(1)
+            rotate(0deg);
+    }
+}
+
+@keyframes starGlow{
+
+    50%{
+        opacity:.55;
+
+        transform:
+            scale(1.25)
+            rotate(18deg);
+    }
+}
+
+
+/* =====================================================
+   ORNAMENT
+===================================================== */
+
+.ornament{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    gap:14px;
+
+    margin:34px auto;
+
+    opacity:0;
+
+    animation:
+        ornamentIn
+        .8s
+        ease
+        .65s
+        forwards;
+}
+
+.ornament::before,
+.ornament::after{
+    content:"";
+
+    width:0;
+    height:1px;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            #a96e5b
+        );
+
+    animation:
+        lineOpen
+        .9s
+        ease
+        .75s
+        forwards;
+}
+
+.ornament::after{
+    background:
+        linear-gradient(
+            90deg,
+            #a96e5b,
+            transparent
+        );
+}
+
+.ornament span{
+    color:#9b604d;
+    font-size:11px;
+}
+
+@keyframes ornamentIn{
+
+    to{
+        opacity:1;
+    }
+}
+
+@keyframes lineOpen{
+
+    to{
+        width:70px;
+    }
+}
+
+
+/* =====================================================
+   HERO MESSAGE
+===================================================== */
+
+.hero-message{
+    max-width:660px;
+
+    margin:auto;
+
+    font-family:
+        "Cormorant Garamond",
+        serif;
+
+    font-size:
+        clamp(
+            22px,
+            3.6vw,
+            29px
+        );
+
+    font-weight:600;
+
+    line-height:1.58;
+
+    color:#40302c;
+
+    opacity:0;
+
+    transform:
+        translateY(15px);
+
+    animation:
+        heroMessage
+        .85s
+        ease
+        .9s
+        forwards;
+}
+
+.and-line{
+    margin-top:24px;
+
+    color:#8e5047;
+
+    font-family:
+        "Cormorant Garamond",
+        serif;
+
+    font-size:26px;
+
+    font-weight:600;
+
+    font-style:italic;
+
+    opacity:0;
+
+    animation:
+        heroMessage
+        .8s
+        ease
+        1.2s
+        forwards;
+}
+
+@keyframes heroMessage{
+
+    to{
+        opacity:1;
+
+        transform:
+            translateY(0);
+    }
+}
+
+.scroll-note{
+    margin-top:55px;
+
+    color:#704a43;
+
+    font-size:9px;
+    font-weight:600;
+
+    letter-spacing:3px;
+
+    text-transform:uppercase;
+
+    opacity:0;
+
+    animation:
+        heroFade
+        .8s
+        ease
+        1.5s
+        forwards;
+}
+
+.scroll-arrow{
+    display:block;
+
+    margin-top:8px;
+
+    font-size:17px;
+
+    animation:
+        down
+        1.8s
+        ease-in-out
+        infinite;
+}
+
+@keyframes down{
+
+    50%{
+        transform:
+            translateY(7px);
+    }
+}
+
+
+/* =====================================================
+   STORY
+===================================================== */
+
+.story{
+    padding:
+        40px
+        0
+        120px;
+}
+
+.story-block{
+    position:relative;
+
+    padding:
+        58px
+        0;
+
+    border-bottom:
+        1px solid
+        rgba(87,54,47,.17);
+}
+
+.story-block:last-child{
+    border-bottom:none;
+}
+
+.story p{
+    margin:
+        0
+        0
+        24px;
+
+    font-family:
+        "Cormorant Garamond",
+        serif;
+
+    font-size:
+        clamp(
+            22px,
+            3.3vw,
+            28px
+        );
+
+    font-weight:600;
+
+    line-height:1.62;
+
+    color:#382a27;
+}
+
+.story p:last-child{
+    margin-bottom:0;
+}
+
+
+/* =====================================================
+   SCROLL REVEAL
+===================================================== */
+
+.reveal{
+    opacity:0;
+
+    transform:
+        translateY(34px);
+
+    transition:
+        opacity .85s ease,
+        transform .95s cubic-bezier(.2,.7,.2,1);
+}
+
+.reveal.visible{
+    opacity:1;
+
+    transform:
+        translateY(0);
+}
+
+.reveal-left{
+    opacity:0;
+
+    transform:
+        translateX(-32px);
+
+    transition:
+        opacity .85s ease,
+        transform .95s cubic-bezier(.2,.7,.2,1);
+}
+
+.reveal-left.visible{
+    opacity:1;
+
+    transform:
+        translateX(0);
+}
+
+.reveal-right{
+    opacity:0;
+
+    transform:
+        translateX(32px);
+
+    transition:
+        opacity .85s ease,
+        transform .95s cubic-bezier(.2,.7,.2,1);
+}
+
+.reveal-right.visible{
+    opacity:1;
+
+    transform:
+        translateX(0);
+}
+
+
+/* =====================================================
+   GIFT QUESTION
+===================================================== */
+
+.gift-question{
+    text-align:center;
+
+    padding-top:80px;
+    padding-bottom:80px;
+}
+
+.gift-question .small{
+    margin-bottom:7px;
+
+    color:#382724;
+
+    font-size:
+        clamp(
+            27px,
+            5vw,
+            36px
+        );
+
+    font-weight:700;
+}
+
+.bekar{
+    display:inline-block;
+
+    position:relative;
+
+    margin:
+        18px
+        0
+        12px;
+
+    color:#914d44;
+
+    font-family:
+        "Cormorant Garamond",
+        serif;
+
+    font-size:
+        clamp(
+            58px,
+            11vw,
+            88px
+        );
+
+    font-weight:600;
+
+    font-style:italic;
+
+    line-height:1;
+
+    transform:
+        rotate(-2deg);
+}
+
+.gift-question.visible
+.bekar{
+    animation:
+        bekarPop
+        .75s
+        cubic-bezier(.2,1.5,.4,1)
+        .3s
+        both;
+}
+
+@keyframes bekarPop{
+
+    from{
+        opacity:0;
+
+        transform:
+            scale(.65)
+            rotate(-8deg);
+    }
+
+    65%{
+        transform:
+            scale(1.08)
+            rotate(1deg);
+    }
+
+    to{
+        opacity:1;
+
+        transform:
+            scale(1)
+            rotate(-2deg);
+    }
+}
+
+.bekar::after{
+    content:"";
+
+    position:absolute;
+
+    left:3%;
+    right:3%;
+    bottom:-8px;
+
+    height:2px;
+
+    background:#a96a5a;
+
+    transform:
+        scaleX(0);
+
+    transform-origin:left;
+
+    transition:
+        transform
+        .9s
+        ease
+        .7s;
+}
+
+.gift-question.visible
+.bekar::after{
+    transform:
+        scaleX(1);
+}
+
+.dekha{
+    margin-top:22px !important;
+
+    color:#75473f !important;
+
+    font-size:23px !important;
+
+    font-style:italic;
+}
+
+
+/* =====================================================
+   TITLES
+===================================================== */
+
+.chapter{
+    margin-bottom:26px;
+
+    color:#864e45;
+
+    font-size:10px;
+    font-weight:700;
+
+    letter-spacing:3px;
+
+    text-transform:uppercase;
+}
+
+.soft-title{
+    margin-bottom:28px;
+
+    font-family:
+        "Cormorant Garamond",
+        serif;
+
+    font-size:
+        clamp(
+            38px,
+            7vw,
+            54px
+        );
+
+    font-weight:700;
+
+    line-height:1;
+
+    color:#30211f;
+}
+
+
+/* =====================================================
+   AGE
+===================================================== */
+
+.age-line{
+    margin:
+        31px
+        0 !important;
+
+    text-align:center;
+
+    color:#8f4e45 !important;
+
+    font-size:
+        clamp(
+            32px,
+            6vw,
+            45px
+        ) !important;
+
+    font-weight:700 !important;
+
+    font-style:italic;
+}
+
+.shat{
+    margin:
+        34px
+        0
+        13px;
+
+    text-align:center;
+
+    color:#8f4e45;
+
+    font-family:
+        "Cormorant Garamond",
+        serif;
+
+    font-size:
+        clamp(
+            39px,
+            7vw,
+            55px
+        );
+
+    font-weight:600;
+
+    font-style:italic;
+}
+
+.visible .shat{
+    animation:
+        shatMove
+        .7s
+        ease
+        .4s
+        both;
+}
+
+@keyframes shatMove{
+
+    from{
+        opacity:0;
+
+        transform:
+            translateX(-18px)
+            rotate(-5deg);
+    }
+
+    to{
+        opacity:1;
+
+        transform:
+            translateX(0)
+            rotate(-1deg);
+    }
+}
+
+.oops{
+    text-align:center;
+
+    color:#493430 !important;
+
+    font-size:21px !important;
+}
+
+
+/* =====================================================
+   WEB DEVELOPER
+===================================================== */
+
+.dev-line{
+    position:relative;
+
+    padding-left:31px;
+}
+
+.dev-line::before{
+    content:"</>";
+
+    position:absolute;
+
+    left:0;
+    top:6px;
+
+    color:#8f4f45;
+
+    font-family:monospace;
+
+    font-size:13px;
+
+    font-weight:700;
+}
+
+.visible .dev-line::before{
+    animation:
+        codeBlink
+        1.4s
+        ease
+        2;
+}
+
+@keyframes codeBlink{
+
+    50%{
+        opacity:.3;
+    }
+}
+
+
+/* =====================================================
+   DREAM
+===================================================== */
+
+.dream-highlight{
+    margin:
+        36px
+        0 !important;
+
+    text-align:center;
+
+    color:#8d4c43 !important;
+
+    font-size:
+        clamp(
+            40px,
+            8vw,
+            59px
+        ) !important;
+
+    font-weight:700 !important;
+
+    font-style:italic;
+}
+
+.visible .dream-highlight{
+    animation:
+        dreamGlow
+        2.2s
+        ease-in-out
+        .35s
+        2;
+}
+
+@keyframes dreamGlow{
+
+    50%{
+        text-shadow:
+            0 0 22px
+            rgba(143,78,69,.18);
+
+        transform:
+            scale(1.025);
+    }
+}
+
+.rocket-line{
+    margin:
+        34px
+        0 !important;
+
+    text-align:center;
+
+    color:#46302c !important;
+
+    font-size:
+        clamp(
+            28px,
+            5vw,
+            36px
+        ) !important;
+
+    font-weight:700 !important;
+}
+
+.visible .rocket-line{
+    animation:
+        rocketIn
+        .9s
+        cubic-bezier(.2,.9,.3,1)
+        .45s
+        both;
+}
+
+@keyframes rocketIn{
+
+    from{
+        opacity:0;
+
+        transform:
+            translate(-18px,15px);
+    }
+
+    to{
+        opacity:1;
+
+        transform:
+            translate(0);
+    }
+}
+
+
+/* =====================================================
+   CONVERSATION
+===================================================== */
+
+.conversation{
+    margin:
+        38px
+        0;
+}
+
+.dialogue{
+    margin:
+        17px
+        0 !important;
+
+    font-size:
+        clamp(
+            21px,
+            3vw,
+            26px
+        ) !important;
+
+    transition:
+        transform
+        .3s
+        ease;
+}
+
+.dialogue:hover{
+    transform:
+        translateX(4px);
+}
+
+.dialogue.you{
+    padding-left:24px;
+
+    border-left:
+        3px solid
+        #9c6256;
+
+    color:#3d2a27 !important;
+
+    font-style:italic;
+}
+
+.dialogue.me{
+    padding-left:24px;
+
+    color:#84483f !important;
+
+    font-weight:700 !important;
+}
+
+
+/* =====================================================
+   SORRY
+===================================================== */
+
+.abey{
+    margin:
+        38px
+        0
+        8px !important;
+
+    text-align:center;
+
+    color:#914d44 !important;
+
+    font-size:
+        clamp(
+            42px,
+            8vw,
+            62px
+        ) !important;
+
+    font-weight:700 !important;
+
+    font-style:italic;
+}
+
+.visible .abey{
+    animation:
+        abeyShake
+        .6s
+        ease
+        .4s
+        both;
+}
+
+@keyframes abeyShake{
+
+    0%{
+        opacity:0;
+        transform:translateX(0);
+    }
+
+    30%{
+        opacity:1;
+        transform:translateX(-5px);
+    }
+
+    55%{
+        transform:translateX(5px);
+    }
+
+    75%{
+        transform:translateX(-2px);
+    }
+
+    100%{
+        opacity:1;
+        transform:translateX(0);
+    }
+}
+
+.sorry-line{
+    text-align:center;
+}
+
+.forget{
+    margin-top:34px;
+
+    text-align:center;
+
+    color:#3f2d29;
+
+    font-family:
+        "Cormorant Garamond",
+        serif;
+
+    font-size:
+        clamp(
+            24px,
+            4vw,
+            30px
+        );
+
+    font-weight:600;
+
+    line-height:1.6;
+
+    font-style:italic;
+}
+
+
+/* =====================================================
+   EYES
+===================================================== */
+
+.eyes{
+    margin:
+        34px
+        0 !important;
+
+    text-align:center;
+
+    color:#8d4c43 !important;
+
+    font-size:
+        clamp(
+            37px,
+            7vw,
+            54px
+        ) !important;
+
+    font-weight:700 !important;
+
+    font-style:italic;
+}
+
+.visible .eyes{
+    animation:
+        eyesGlow
+        1.8s
+        ease
+        .4s
+        both;
+}
+
+@keyframes eyesGlow{
+
+    from{
+        opacity:0;
+
+        letter-spacing:4px;
+    }
+
+    to{
+        opacity:1;
+
+        letter-spacing:0;
+    }
+}
+
+
+/* =====================================================
+   FINAL
+===================================================== */
+
+.final{
+    min-height:100svh;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    position:relative;
+
+    overflow:hidden;
+
+    padding:
+        110px
+        0;
+
+    text-align:center;
+}
+
+.final-inner{
+    width:100%;
+
+    position:relative;
+
+    z-index:2;
+}
+
+.final-intro{
+    margin-bottom:35px;
+
+    color:#3d2c29;
+
+    font-family:
+        "Cormorant Garamond",
+        serif;
+
+    font-size:25px;
+
+    font-weight:600;
+
+    font-style:italic;
+}
+
+.final-star{
+    margin-bottom:26px;
+
+    color:#965d49;
+
+    font-size:22px;
+
+    animation:
+        starGlow
+        2.7s
+        ease-in-out
+        infinite;
+}
+
+.final h2{
+    font-family:
+        "Cormorant Garamond",
+        serif;
+
+    font-size:
+        clamp(
+            52px,
+            10vw,
+            88px
+        );
+
+    font-weight:700;
+
+    line-height:.96;
+
+    letter-spacing:-1.5px;
+
+    color:#2c1e1c;
+}
+
+.final h2 span{
+    display:block;
+
+    margin-top:9px;
+
+    color:#8e4c43;
+
+    font-style:italic;
+
+    font-weight:600;
+}
+
+.final-copy{
+    max-width:620px;
+
+    margin:
+        43px
+        auto
+        0;
+
+    color:#392825;
+
+    font-family:
+        "Cormorant Garamond",
+        serif;
+
+    font-size:
+        clamp(
+            23px,
+            4vw,
+            29px
+        );
+
+    font-weight:600;
+
+    line-height:1.62;
+}
+
+.everything{
+    margin-top:28px;
+
+    color:#8d4c43;
+
+    font-family:
+        "Cormorant Garamond",
+        serif;
+
+    font-size:
+        clamp(
+            34px,
+            6vw,
+            48px
+        );
+
+    font-weight:700;
+
+    font-style:italic;
+}
+
+.final.visible .everything{
+    animation:
+        everythingPop
+        .9s
+        cubic-bezier(.2,1.3,.4,1)
+        .5s
+        both;
+}
+
+@keyframes everythingPop{
+
+    from{
+        opacity:0;
+
+        transform:
+            scale(.88);
+    }
+
+    to{
+        opacity:1;
+
+        transform:
+            scale(1);
+    }
+}
+
+.thankyou{
+    margin-top:55px;
+
+    color:#523832;
+
+    font-size:12px;
+
+    font-weight:700;
+
+    letter-spacing:1.8px;
+}
+
+.again{
+    margin-top:48px;
+
+    color:#68443d;
+
+    font-family:
+        "Cormorant Garamond",
+        serif;
+
+    font-size:23px;
+
+    font-weight:600;
+
+    font-style:italic;
+}
+
+.last-birthday{
+    margin-top:7px;
+
+    color:#88483f;
+
+    font-family:
+        "Cormorant Garamond",
+        serif;
+
+    font-size:
+        clamp(
+            48px,
+            9vw,
+            77px
+        );
+
+    font-weight:700;
+}
+
+
+/* =====================================================
+   FINAL CONFETTI
+===================================================== */
+
+.final-confetti{
+    position:absolute;
+    inset:0;
+
+    overflow:hidden;
+
+    pointer-events:none;
+
+    z-index:1;
+}
+
+.confetti{
+    position:absolute;
+
+    top:-20px;
+
+    opacity:0;
+
+    color:#a46953;
+
+    font-size:11px;
+
+    animation:
+        confettiFall
+        linear
+        forwards;
+}
+
+@keyframes confettiFall{
+
+    0%{
+        opacity:0;
+
+        transform:
+            translateY(-20px)
+            rotate(0deg);
+    }
+
+    12%{
+        opacity:.55;
+    }
+
+    80%{
+        opacity:.35;
+    }
+
+    100%{
+        opacity:0;
+
+        transform:
+            translateY(105vh)
+            rotate(260deg);
+    }
+}
+
+.end-symbol{
+    padding-bottom:60px;
+
+    text-align:center;
+
+    color:#8d5847;
+
+    font-size:16px;
+
+    letter-spacing:13px;
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media(max-width:600px){
+
+    .wrapper{
+        width:min(100% - 34px,760px);
+    }
+
+
+    /* POPUP */
+
+    .birthday-modal{
+        padding:17px;
+    }
+
+    .birthday-card{
+        width:100%;
+
+        padding:
+            36px
+            20px
+            26px;
+
+        border-radius:25px;
+    }
+
+    .birthday-top-icons{
+        gap:15px;
+
+        margin-bottom:19px;
+    }
+
+    .cake-icon{
+        font-size:57px;
+    }
+
+    .party-left,
+    .party-right{
+        font-size:27px;
+    }
+
+    .birthday-mini-title{
+        font-size:7.5px;
+
+        letter-spacing:2px;
+    }
+
+    .birthday-popup-title{
+        font-size:
+            clamp(
+                40px,
+                12vw,
+                54px
+            );
+    }
+
+    .birthday-popup-text{
+        font-size:20px;
+    }
+
+    .birthday-ok-btn{
+        min-width:160px;
+
+        padding:
+            13px
+            25px;
+    }
+
+
+    /* PAGE */
+
+    .hero{
+        padding:
+            70px
+            0
+            55px;
+    }
+
+    .tiny-date{
+        margin-bottom:26px;
+
+        font-size:8px;
+
+        letter-spacing:2.6px;
+    }
+
+    .hero h1{
+        letter-spacing:-1px;
+    }
+
+    .hero-message{
+        font-size:23px;
+
+        line-height:1.55;
+    }
+
+    .story{
+        padding-bottom:70px;
+    }
+
+    .story-block{
+        padding:
+            45px
+            0;
+    }
+
+    .story p{
+        font-size:23px;
+
+        line-height:1.57;
+    }
+
+    .gift-question{
+        padding-top:55px;
+        padding-bottom:60px;
+    }
+
+    .music-control{
+        right:12px;
+        bottom:12px;
+
+        padding:8px;
+    }
+
+    .music-text{
+        display:none;
+    }
+
+    .music-icon{
+        width:32px;
+        height:32px;
+    }
+
+    .final{
+        padding:
+            85px
+            0;
+    }
+
+    .reveal-left,
+    .reveal-right{
+        transform:
+            translateY(28px);
+    }
+
+    .reveal-left.visible,
+    .reveal-right.visible{
+        transform:
+            translateY(0);
+    }
+}
+
+
+@media(max-width:360px){
+
+    .wrapper{
+        width:min(100% - 26px,760px);
+    }
+
+    .birthday-card{
+        padding:
+            31px
+            17px
+            23px;
+    }
+
+    .cake-icon{
+        font-size:51px;
+    }
+
+    .hero-message,
+    .story p{
+        font-size:21px;
+    }
+
+    .story-block{
+        padding:
+            38px
+            0;
+    }
+}
+
+
+/* =====================================================
+   REDUCED MOTION
+===================================================== */
+
+@media(prefers-reduced-motion:reduce){
+
+    *{
+        animation-duration:.01ms !important;
+        animation-iteration-count:1 !important;
+        transition-duration:.01ms !important;
+    }
+
+    html{
+        scroll-behavior:auto;
+    }
+
+    .reveal,
+    .reveal-left,
+    .reveal-right,
+    .hero h1,
+    .hero-message,
+    .tiny-date,
+    .hero-star,
+    .ornament,
+    .and-line,
+    .scroll-note{
+        opacity:1 !important;
+        transform:none !important;
+    }
+}
+
+
+/* =====================================================
+   BIRTHDAY COUNTDOWN LOCK
+===================================================== */
+.countdown-lock{
+    position:fixed;
+    inset:0;
+    z-index:100000;
+    display:none;
+    align-items:center;
+    justify-content:center;
+    padding:22px;
+    overflow:hidden;
+    background:
+        radial-gradient(circle at 50% 15%,rgba(225,164,146,.32),transparent 34%),
+        radial-gradient(circle at 10% 88%,rgba(205,184,219,.23),transparent 34%),
+        radial-gradient(circle at 92% 82%,rgba(235,197,145,.20),transparent 31%),
+        linear-gradient(145deg,#fffaf6 0%,#fff0e9 50%,#fff9f5 100%);
+}
+.countdown-lock.active{display:flex;}
+.countdown-lock::before,.countdown-lock::after{
+    content:"";position:absolute;border-radius:50%;filter:blur(80px);pointer-events:none;
+}
+.countdown-lock::before{width:310px;height:310px;left:-130px;top:-100px;background:rgba(224,157,139,.23);animation:none;}
+.countdown-lock::after{width:340px;height:340px;right:-150px;bottom:-130px;background:rgba(198,175,215,.22);animation:none;}
+@keyframes countGlow{to{transform:translate(35px,28px) scale(1.12)}}
+.countdown-card{
+    position:relative;z-index:2;width:min(100%,690px);padding:48px 36px 38px;text-align:center;
+    border:1px solid rgba(118,70,59,.16);border-radius:32px;background:rgba(255,252,249,.91);
+    backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);box-shadow:0 30px 90px rgba(77,43,36,.16);
+    animation:none;
+}
+@keyframes countCardIn{from{opacity:0;transform:translateY(25px) scale(.94)}to{opacity:1;transform:none}}
+.countdown-icon{font-size:42px;margin-bottom:17px;animation:none;}
+@keyframes countIcon{50%{transform:translateY(-5px) rotate(5deg)}}
+.countdown-card,.countdown-icon{transform:none !important;}
+.countdown-kicker{color:#875249;font-size:9px;font-weight:700;letter-spacing:2.8px;text-transform:uppercase;margin-bottom:18px;}
+.countdown-title{font-family:"Cormorant Garamond",serif;font-size:clamp(38px,7vw,62px);line-height:1.02;color:#2d201e;font-weight:700;letter-spacing:-1px;}
+.countdown-title span{display:block;color:#914f46;font-style:italic;font-weight:600;margin-top:8px;}
+.countdown-message{max-width:560px;margin:22px auto 0;color:#493430;font-family:"Cormorant Garamond",serif;font-size:clamp(20px,3.6vw,26px);font-weight:600;line-height:1.5;}
+.countdown-ornament{display:flex;align-items:center;justify-content:center;gap:12px;margin:25px auto;}
+.countdown-ornament::before,.countdown-ornament::after{content:"";width:62px;height:1px;background:linear-gradient(90deg,transparent,#a96e5b);}
+.countdown-ornament::after{background:linear-gradient(90deg,#a96e5b,transparent)}
+.countdown-ornament b{font-size:10px;color:#9a5c4d;font-weight:400;}
+.countdown-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:11px;margin-top:28px;}
+.countdown-unit{padding:18px 8px 14px;border:1px solid rgba(118,70,59,.13);border-radius:18px;background:rgba(255,248,243,.72);box-shadow:0 9px 24px rgba(80,45,37,.06);}
+.countdown-number{display:block;color:#7f473f;font-family:"Cormorant Garamond",serif;font-size:clamp(31px,6vw,48px);font-weight:700;line-height:1;font-variant-numeric:tabular-nums;}
+.countdown-label{display:block;margin-top:8px;color:#775650;font-size:8px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;}
+.countdown-note{margin-top:25px;color:#744b44;font-size:10px;font-weight:600;letter-spacing:1.1px;line-height:1.6;}
+.countdown-date{margin-top:11px;color:#9a6559;font-family:"Cormorant Garamond",serif;font-size:18px;font-weight:600;font-style:italic;}
+@media(max-width:600px){.countdown-lock{padding:16px}.countdown-card{padding:36px 17px 29px;border-radius:25px}.countdown-grid{gap:7px}.countdown-unit{padding:15px 3px 12px;border-radius:14px}.countdown-label{font-size:6.5px;letter-spacing:.8px}.countdown-message{font-size:21px}.countdown-icon{font-size:36px}}
+@media(max-width:360px){.countdown-card{padding:31px 12px 25px}.countdown-grid{gap:5px}.countdown-number{font-size:29px}.countdown-label{font-size:6px}}
+
+
+/* =====================================================
+   COUNTDOWN — COMPLETELY STATIC / NO ANIMATION
+===================================================== */
+.countdown-lock,
+.countdown-lock *,
+.countdown-lock *::before,
+.countdown-lock *::after,
+.countdown-lock::before,
+.countdown-lock::after{
+    animation:none !important;
+    transition:none !important;
+    transform:none !important;
+}
+
+.countdown-lock::before,
+.countdown-lock::after{
+    animation:none !important;
+    transform:none !important;
+}
+
+.countdown-card{
+    animation:none !important;
+    transition:none !important;
+    transform:none !important;
+    opacity:1 !important;
+}
+
+.countdown-icon,
+.countdown-kicker,
+.countdown-title,
+.countdown-title span,
+.countdown-message,
+.countdown-ornament,
+.countdown-grid,
+.countdown-unit,
+.countdown-number,
+.countdown-label,
+.countdown-note,
+.countdown-date{
+    animation:none !important;
+    transition:none !important;
+    transform:none !important;
+}
+
+/* Keep timer digits visually fixed while values change */
+.countdown-number{
+    font-variant-numeric:tabular-nums !important;
+    font-feature-settings:"tnum" 1 !important;
+    display:block;
+    width:100%;
+}
+
+
+/* =====================================================
+   PHONE COUNTDOWN — FIXED, STATIC, FITS SMALL SCREENS
+   The countdown screen itself never zooms/moves.
+   Only the numeric text changes.
+===================================================== */
+@media (max-width: 600px){
+    html, body{
+        width:100%;
+        max-width:100%;
+        overflow-x:hidden;
+    }
+
+    .countdown-lock{
+        position:fixed !important;
+        inset:0 !important;
+        width:100vw !important;
+        height:100dvh !important;
+        min-height:100dvh !important;
+        padding:
+            max(10px, env(safe-area-inset-top))
+            max(10px, env(safe-area-inset-right))
+            max(10px, env(safe-area-inset-bottom))
+            max(10px, env(safe-area-inset-left)) !important;
+        display:none;
+        align-items:center !important;
+        justify-content:center !important;
+        overflow:hidden !important;
+        overscroll-behavior:none;
+    }
+
+    .countdown-lock.active{
+        display:flex !important;
+    }
+
+    .countdown-card{
+        width:100% !important;
+        max-width:390px !important;
+        max-height:calc(100dvh - 20px) !important;
+        margin:0 auto !important;
+        padding:22px 12px 18px !important;
+        border-radius:22px !important;
+        overflow:hidden !important;
+        animation:none !important;
+        transition:none !important;
+        transform:none !important;
+        opacity:1 !important;
+    }
+
+    .countdown-icon{
+        font-size:30px !important;
+        line-height:1 !important;
+        margin-bottom:10px !important;
+    }
+
+    .countdown-kicker{
+        margin-bottom:10px !important;
+        font-size:7px !important;
+        line-height:1.25 !important;
+        letter-spacing:1.4px !important;
+    }
+
+    .countdown-title{
+        font-size:clamp(30px, 9.2vw, 40px) !important;
+        line-height:1 !important;
+        letter-spacing:-.5px !important;
+    }
+
+    .countdown-title span{
+        margin-top:5px !important;
+    }
+
+    .countdown-message{
+        margin:12px auto 0 !important;
+        font-size:17px !important;
+        line-height:1.32 !important;
+    }
+
+    .countdown-ornament{
+        margin:12px auto !important;
+        gap:8px !important;
+    }
+
+    .countdown-ornament::before,
+    .countdown-ornament::after{
+        width:42px !important;
+    }
+
+    .countdown-grid{
+        grid-template-columns:repeat(4, minmax(0,1fr)) !important;
+        gap:5px !important;
+        margin-top:13px !important;
+        width:100% !important;
+    }
+
+    .countdown-unit{
+        min-width:0 !important;
+        padding:11px 2px 9px !important;
+        border-radius:12px !important;
+        overflow:hidden !important;
+    }
+
+    .countdown-number{
+        width:100% !important;
+        min-width:0 !important;
+        font-size:clamp(25px, 8vw, 34px) !important;
+        line-height:1 !important;
+        font-variant-numeric:tabular-nums !important;
+        font-feature-settings:"tnum" 1 !important;
+        white-space:nowrap !important;
+    }
+
+    .countdown-label{
+        margin-top:5px !important;
+        font-size:5.7px !important;
+        line-height:1 !important;
+        letter-spacing:.35px !important;
+        white-space:nowrap !important;
+    }
+
+    .countdown-note{
+        margin-top:13px !important;
+        font-size:8px !important;
+        line-height:1.25 !important;
+    }
+
+    .countdown-date{
+        margin-top:5px !important;
+        font-size:14px !important;
+        line-height:1.15 !important;
+    }
+
+    /* Disable EVERY possible motion specifically inside countdown on phone */
+    .countdown-lock,
+    .countdown-lock *,
+    .countdown-lock *::before,
+    .countdown-lock *::after,
+    .countdown-lock::before,
+    .countdown-lock::after{
+        animation:none !important;
+        transition:none !important;
+        transform:none !important;
+    }
+}
+
+/* Short phones: reduce vertical spacing rather than scaling the card */
+@media (max-width:600px) and (max-height:700px){
+    .countdown-card{padding:15px 10px 13px !important;}
+    .countdown-icon{font-size:25px !important;margin-bottom:7px !important;}
+    .countdown-kicker{margin-bottom:7px !important;}
+    .countdown-title{font-size:clamp(27px,8.4vw,34px) !important;}
+    .countdown-message{margin-top:8px !important;font-size:15.5px !important;line-height:1.25 !important;}
+    .countdown-ornament{margin:8px auto !important;}
+    .countdown-grid{margin-top:9px !important;}
+    .countdown-unit{padding:9px 2px 7px !important;}
+    .countdown-number{font-size:clamp(23px,7.5vw,30px) !important;}
+    .countdown-note{margin-top:9px !important;}
+    .countdown-date{font-size:13px !important;}
+}
+
+</style>
+</head>
+
+
+<body class="modal-open">
+
+
+<!-- =====================================================
+     BIRTHDAY COUNTDOWN LOCK
+===================================================== -->
+<div class="countdown-lock" id="countdownLock" aria-live="polite">
+    <div class="countdown-card">
+        <div class="countdown-icon">🎁</div>
+        <div class="countdown-kicker">✦ Birthday Surprise Locked ✦</div>
+        <h1 class="countdown-title">Cheating hai ji... 😭<span>18 ko bola tha na open karne ke liye?</span></h1>
+        <div class="countdown-ornament"><b>✦</b></div>
+        <p class="countdown-message">Abhi nahi. Aap jaiye... 18 ko aana aap. Tabhi ye surprise khulega. 😌</p>
+        <div class="countdown-grid">
+            <div class="countdown-unit"><span class="countdown-number" id="countDays">00</span><span class="countdown-label">Days</span></div>
+            <div class="countdown-unit"><span class="countdown-number" id="countHours">00</span><span class="countdown-label">Hours</span></div>
+            <div class="countdown-unit"><span class="countdown-number" id="countMinutes">00</span><span class="countdown-label">Minutes</span></div>
+            <div class="countdown-unit"><span class="countdown-number" id="countSeconds">00</span><span class="countdown-label">Seconds</span></div>
+        </div>
+        <div class="countdown-note">Surprise unlock hoga</div>
+        <div class="countdown-date">18 October 2026 • 12:00 AM IST</div>
+    </div>
+</div>
+
+
+
+<!-- =====================================================
+     OPENING BIRTHDAY POPUP
+===================================================== -->
+
+<div class="birthday-modal" id="birthdayModal">
+
+    <div class="modal-glow modal-glow-one"></div>
+    <div class="modal-glow modal-glow-two"></div>
+
+    <div
+        class="birthday-particles"
+        id="birthdayParticles"
+    ></div>
+
+
+    <div class="birthday-card">
+
+        <div class="birthday-top-icons">
+
+            <span class="party-left">
+                🎉
+            </span>
+
+            <span class="cake-icon">
+                🎂
+            </span>
+
+            <span class="party-right">
+                🎉
+            </span>
+
+        </div>
+
+
+        <div class="birthday-mini-title">
+            ✦ A LITTLE BIRTHDAY SURPRISE ✦
+        </div>
+
+
+        <h1 class="birthday-popup-title">
+
+            Happy Birthday
+
+            <span>
+                Miss Princy Sahiba!
+            </span>
+
+        </h1>
+
+
+        <div class="birthday-divider">
+
+            <span></span>
+
+            <b>✦</b>
+
+            <span></span>
+
+        </div>
+
+
+        <p class="birthday-popup-text">
+            Aaj ka din thoda special hai...
+            <br>
+            aur ye chhota sa page bhi. ✨
+        </p>
+
+
+        <button
+            type="button"
+            class="birthday-ok-btn"
+            id="birthdayOkBtn"
+        >
+
+            <span>
+                OK
+            </span>
+
+            <span class="button-spark">
+                ✦
+            </span>
+
+        </button>
+
+
+        <div class="birthday-bottom-text">
+            Tap OK to continue
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<!-- =====================================================
+     BACKGROUND
+===================================================== -->
+
+<div class="page-bg"></div>
+
+<div class="glow glow-one"></div>
+
+<div class="glow glow-two"></div>
+
+<div
+    class="sparkle-layer"
+    id="sparkleLayer"
+></div>
+
+
+
+<!-- =====================================================
+     MUSIC
+===================================================== -->
+
+<audio
+    id="bgMusic"
+    loop
+    preload="auto"
+>
+    <source
+        src="music.mp3"
+        type="audio/mpeg"
+    >
+</audio>
+
+
+<button
+    class="music-control"
+    id="musicControl"
+    type="button"
+    aria-label="Music control"
+>
+
+    <span
+        class="music-icon"
+        id="musicIcon"
+    >
+        ♫
+    </span>
+
+    <span
+        class="music-text"
+        id="musicText"
+    >
+        Music
+    </span>
+
+</button>
+
+
+
+<!-- =====================================================
+     HERO
+===================================================== -->
+
+<header class="hero">
+
+<div class="wrapper hero-inner">
+
+    <div class="tiny-date">
+        18 OCTOBER • JUST FOR YOU
+    </div>
+
+
+    <div class="hero-star">
+        ✦
+    </div>
+
+
+    <h1>
+
+        Happy Birthday,
+
+        <span>
+            Mohtrma.
+        </span>
+
+    </h1>
+
+
+    <div class="ornament">
+        <span>✦</span>
+    </div>
+
+
+    <p class="hero-message">
+
+        God bless you with all the things you want and achieve in your life,
+        and God make your dreams that you have in your heart come true,
+        and God give you so much happiness that the sadness never reaches you.
+
+    </p>
+
+
+    <p class="and-line">
+        And, and, and...
+    </p>
+
+
+    <div class="scroll-note">
+
+        Scroll slowly
+
+        <span class="scroll-arrow">
+            ↓
+        </span>
+
+    </div>
+
+</div>
+
+</header>
+
+
+
+<!-- =====================================================
+     STORY
+===================================================== -->
+
+<main class="wrapper story">
+
+
+<!-- GIFT -->
+
+<section
+    class="story-block gift-question reveal"
+>
+
+    <p class="small">
+        Kaisa laga gift?
+    </p>
+
+    <p>
+        Shayad mujhe pata hai.
+    </p>
+
+    <div class="bekar">
+        Bekar.
+    </div>
+
+    <p>
+        I am right?
+    </p>
+
+    <p class="dekha">
+        Dekhaaa...
+    </p>
+
+</section>
+
+
+
+<!-- IDEA -->
+
+<section
+    class="story-block reveal-left"
+>
+
+    <div class="chapter">
+        Achha, suniye...
+    </div>
+
+    <p>
+        Pata hai, bekar hi hai. Vaise bhi kuch khaas hai bhi nahi aur mind
+        chal bhi nahi raha tha ki kya gift doon. Samajh se bahar tha sab,
+        par ho gaya sab aur mil bhi gaya aapko.
+    </p>
+
+    <p>
+        Idea thoda purana hai, par kya karein, kuch samajh hi nahi aaya.
+        Aur aapko bol raha tha, bataiye kya chahiye gift,
+        aapne bataya hi nahi.
+    </p>
+
+</section>
+
+
+
+<!-- WISH -->
+
+<section
+    class="story-block reveal-right"
+>
+
+    <h2 class="soft-title">
+        Chaliye chhodiye...
+    </h2>
+
+    <p>
+        Par aaj ke is shubh avsar par hum aapko badhai aur shubhkamnayein
+        dena chahte hain ki aap hamesha khush raho, hasti raho,
+        muskurati raho, baat karti raho logon se aur logon ko
+        pareshan karti raho jaise bachche karte hain.
+    </p>
+
+</section>
+
+
+
+<!-- 20 -->
+
+<section
+    class="story-block reveal"
+>
+
+    <p>
+        Par maine ye nahi bola aap bachchi ho.
+    </p>
+
+    <p class="age-line">
+        Aap aaj 20 ki ho gayi ho.
+    </p>
+
+    <p>
+        Aap chhoti bachchi nahi, badi bachchi ban gayi ho.
+        Par jaisi bhi ho, aap pyari ho, dulari ho aur haan,
+        aap hamari ho—
+    </p>
+
+    <div class="shat">
+        Shat, shat, shat...
+    </div>
+
+    <p class="oops">
+        gussa nahi! Galti se nikal gaya,
+        rhyming bana raha tha. 😭
+    </p>
+
+</section>
+
+
+
+<!-- DEVELOPER -->
+
+<section
+    class="story-block reveal-left"
+>
+
+    <p class="dev-line">
+        Vaise maine socha tha ki ye likh loon, par web developer hoon,
+        kuch to alag karunga na ji aapke birthday pe.
+        Aur hona bhi chahiye, aap jo special ho.
+    </p>
+
+</section>
+
+
+
+<!-- TRIP -->
+
+<section
+    class="story-block reveal-right"
+>
+
+    <div class="chapter">
+        Aur haan, trip...
+    </div>
+
+    <p>
+        Aur aapka trip bhi ja raha hai, enjoy karna aap achhe se.
+        Poora enjoy karna aap bina tension ke, jaise aap chahti ho—
+        hamesha explore karna.
+    </p>
+
+</section>
+
+
+
+<!-- DREAM -->
+
+<section
+    class="story-block reveal"
+>
+
+    <p>
+        Aur main jaanta bhi hoon ki jo aapka dream hai,
+        woh bhi poora hoga.
+    </p>
+
+    <p class="dream-highlight">
+        Pakka hoga.
+    </p>
+
+    <p>
+        Bas ye kuch cheezein hain jo aapko baandh ke rakhti hain,
+        par, par, par... ye tootega, katega, phatega aur aap azaad.
+        Phir koi nahi rok payega aapko.
+    </p>
+
+    <p class="rocket-line">
+        Rocket ki tarah jaogi aap seedha. 🚀
+    </p>
+
+    <p>
+        Aur mujhe ye pata hai.
+    </p>
+
+</section>
+
+
+
+<!-- CONVERSATION -->
+
+<section
+    class="story-block reveal-left"
+>
+
+    <div class="conversation">
+
+        <p class="dialogue you">
+            Aur aap bologi mann mein ki,
+            “Isko kaise pata? Future dekha hai kya isne?”
+        </p>
+
+        <p class="dialogue me">
+            Phir main bolunga,
+            “Haan, dekha hai.”
+        </p>
+
+        <p>
+            Aur aapko maanna padega kyunki maine bola hai.
+        </p>
+
+        <p class="dialogue you">
+            Aur phir aap bologi ki,
+            “Tumhare bolne se kya hota hai?”
+        </p>
+
+        <p class="dialogue me">
+            Aur phir main bolunga ki,
+            “Bahut kuch hota hai.”
+        </p>
+
+    </div>
+
+    <p>
+        Par maanna aap,
+        hoga sab, hoga sahi.
+    </p>
+
+</section>
+
+
+
+<!-- SORRY -->
+
+<section
+    class="story-block reveal-right"
+>
+
+    <h2 class="soft-title">
+        Samjhi aap?
+    </h2>
+
+    <p>
+        Sochna nahi faltu baat—
+    </p>
+
+    <p class="abey">
+        Abe yaar...
+    </p>
+
+    <p class="sorry-line">
+        ye bol kar phir se yaad dila diya maine.
+    </p>
+
+    <p class="sorry-line">
+        Abe yaar, sorry sorry sorry sorry sorry sorry 😭
+    </p>
+
+    <div class="forget">
+
+        Bhool jaaiye sab, bhool jaaiyeee.
+
+        <br>
+
+        Kuchhh nahi padha aapne abhi.
+
+        <br>
+
+        Bhool jaaiyeee.
+
+    </div>
+
+</section>
+
+
+
+<!-- EYES -->
+
+<section
+    class="story-block reveal"
+>
+
+    <p>
+        To ye bataiye,
+        aap itni pyari kaise lag leti ho aap?
+    </p>
+
+    <p class="eyes">
+        Aur aapki eyes khatarnak.
+    </p>
+
+    <p>
+        Chaliye, zyada nahi bolunga,
+        warna bologi aap ki kya-kya bol raha hai.
+    </p>
+
+</section>
+
+
+</main>
+
+
+
+<!-- =====================================================
+     FINAL
+===================================================== -->
+
+<section
+    class="final reveal"
+    id="finalSection"
+>
+
+<div
+    class="final-confetti"
+    id="finalConfetti"
+></div>
+
+
+<div class="wrapper final-inner">
+
+    <p class="final-intro">
+        Main bas ye bolna chah raha tha ki—
+    </p>
+
+
+    <div class="final-star">
+        ✦
+    </div>
+
+
+    <h2>
+
+        Happy Birthday,
+
+        <span>
+            Miss Princy Sahiba.
+        </span>
+
+    </h2>
+
+
+    <div class="ornament">
+        <span>✦</span>
+    </div>
+
+
+    <p class="final-copy">
+
+        Aapko saari cheezein milein jo aap chahti ho,
+        aur jiske baare mein aap sochti bhi ho woh bhi mile.
+        Sab kuch mile.
+
+    </p>
+
+
+    <div class="everything">
+        Sab, sab, sab, sab kuch.
+    </div>
+
+
+    <p class="thankyou">
+        AND THANK YOU FOR EVERYTHING.
+    </p>
+
+
+    <p class="again">
+        And again...
+    </p>
+
+
+    <div class="last-birthday">
+        Happy Birthday.
+    </div>
+
+</div>
+
+</section>
+
+
+<div class="end-symbol">
+    ✦ ✦ ✦
+</div>
+
+
+
+<script>
+
+/* =====================================================
+   ELEMENTS
+===================================================== */
+
+const music =
+    document.getElementById("bgMusic");
+
+const musicControl =
+    document.getElementById("musicControl");
+
+const musicIcon =
+    document.getElementById("musicIcon");
+
+const musicText =
+    document.getElementById("musicText");
+
+const birthdayModal =
+    document.getElementById("birthdayModal");
+
+const birthdayOkBtn =
+    document.getElementById("birthdayOkBtn");
+
+const birthdayParticles =
+    document.getElementById("birthdayParticles");
+
+
+/* =====================================================
+   18 OCTOBER 2026 COUNTDOWN LOCK — INDIA TIME
+===================================================== */
+const countdownLock = document.getElementById("countdownLock");
+const countDays = document.getElementById("countDays");
+const countHours = document.getElementById("countHours");
+const countMinutes = document.getElementById("countMinutes");
+const countSeconds = document.getElementById("countSeconds");
+
+/* 18 Oct 2026, 12:00 AM IST = 17 Oct 2026, 18:30 UTC */
+const birthdayUnlockTime = Date.UTC(2026, 9, 17, 18, 30, 0);
+let countdownInterval = null;
+
+function twoDigits(value){
+    return String(value).padStart(2,"0");
+}
+
+function unlockBirthdayPage(){
+    if(countdownInterval){
+        clearInterval(countdownInterval);
+        countdownInterval = null;
+    }
+    countdownLock.classList.remove("active");
+    birthdayModal.classList.remove("hide");
+    document.body.classList.add("modal-open");
+}
+
+function updateBirthdayCountdown(){
+    const now = Date.now();
+    let distance = birthdayUnlockTime - now;
+
+    if(distance <= 0){
+        unlockBirthdayPage();
+        return;
+    }
+
+    const dayMs = 24 * 60 * 60 * 1000;
+    const hourMs = 60 * 60 * 1000;
+    const minuteMs = 60 * 1000;
+
+    const days = Math.floor(distance / dayMs);
+    distance %= dayMs;
+    const hours = Math.floor(distance / hourMs);
+    distance %= hourMs;
+    const minutes = Math.floor(distance / minuteMs);
+    distance %= minuteMs;
+    const seconds = Math.floor(distance / 1000);
+
+    countDays.textContent = twoDigits(days);
+    countHours.textContent = twoDigits(hours);
+    countMinutes.textContent = twoDigits(minutes);
+    countSeconds.textContent = twoDigits(seconds);
+}
+
+function initializeBirthdayLock(){
+    if(Date.now() < birthdayUnlockTime){
+        birthdayModal.classList.add("hide");
+        countdownLock.classList.add("active");
+        document.body.classList.add("modal-open");
+        music.pause();
+        updateBirthdayCountdown();
+        countdownInterval = setInterval(updateBirthdayCountdown, 250);
+    }else{
+        unlockBirthdayPage();
+    }
+}
+
+initializeBirthdayLock();
+
+
+
+/* =====================================================
+   MUSIC SETTINGS
+===================================================== */
+
+/*
+   0.05 = 5% volume.
+
+   Agar aur low chahiye:
+   0.03 kar dena.
+
+   Agar thoda louder:
+   0.07 kar dena.
+*/
+
+music.volume = 0.05;
+
+
+
+function playingUI(){
+
+    musicControl.classList.add(
+        "playing"
+    );
+
+    musicIcon.textContent =
+        "❚❚";
+
+    musicText.textContent =
+        "Playing";
+}
+
+
+
+function pausedUI(){
+
+    musicControl.classList.remove(
+        "playing"
+    );
+
+    musicIcon.textContent =
+        "♫";
+
+    musicText.textContent =
+        "Music";
+}
+
+
+
+/* =====================================================
+   OPENING POPUP PARTICLES
+===================================================== */
+
+const openingSymbols = [
+    "✦",
+    "✧",
+    "•",
+    "🎉"
+];
+
+
+for(let i = 0; i < 22; i++){
+
+    const particle =
+        document.createElement(
+            "span"
+        );
+
+
+    particle.className =
+        "opening-particle";
+
+
+    particle.textContent =
+        openingSymbols[
+            Math.floor(
+                Math.random() *
+                openingSymbols.length
+            )
+        ];
+
+
+    particle.style.left =
+        (Math.random() * 100)
+        + "%";
+
+
+    particle.style.fontSize =
+        (7 + Math.random() * 10)
+        + "px";
+
+
+    particle.style.animationDuration =
+        (5 + Math.random() * 5)
+        + "s";
+
+
+    particle.style.animationDelay =
+        (Math.random() * 4)
+        + "s";
+
+
+    birthdayParticles.appendChild(
+        particle
+    );
+}
+
+
+
+/* =====================================================
+   OK BUTTON
+===================================================== */
+
+birthdayOkBtn.addEventListener(
+    "click",
+    function(){
+
+        /*
+           IMPORTANT:
+           Music play() is called DIRECTLY
+           from OK click.
+
+           This makes audio much more reliable
+           in Chrome / mobile browsers.
+        */
+
+        music.currentTime = 0;
+
+        music.volume = 0.05;
+
+
+        const playPromise =
+            music.play();
+
+
+        if(playPromise !== undefined){
+
+            playPromise
+                .then(function(){
+
+                    playingUI();
+
+                })
+                .catch(function(error){
+
+                    console.log(
+                        "Music could not start:",
+                        error
+                    );
+
+                    pausedUI();
+
+                });
+        }
+
+
+        /*
+           Close popup
+        */
+
+        birthdayModal.classList.add(
+            "closing"
+        );
+
+
+        setTimeout(
+            function(){
+
+                birthdayModal.classList.add(
+                    "hide"
+                );
+
+                birthdayModal.classList.remove(
+                    "closing"
+                );
+
+
+                document.body.classList.remove(
+                    "modal-open"
+                );
+
+
+                window.scrollTo(
+                    0,
+                    0
+                );
+
+            },
+            430
+        );
+
+    }
+);
+
+
+
+/* =====================================================
+   MUSIC CONTROL BUTTON
+===================================================== */
+
+musicControl.addEventListener(
+    "click",
+    function(event){
+
+        event.stopPropagation();
+
+
+        if(music.paused){
+
+            music.volume = 0.05;
+
+
+            const promise =
+                music.play();
+
+
+            if(promise !== undefined){
+
+                promise
+                    .then(function(){
+
+                        playingUI();
+
+                    })
+                    .catch(function(){
+
+                        pausedUI();
+
+                    });
+            }
+
+        }else{
+
+            music.pause();
+
+            pausedUI();
+
+        }
+
+    }
+);
+
+
+music.addEventListener(
+    "play",
+    playingUI
+);
+
+
+music.addEventListener(
+    "pause",
+    pausedUI
+);
+
+
+
+/* =====================================================
+   SCROLL REVEAL
+===================================================== */
+
+const revealElements =
+    document.querySelectorAll(
+        ".reveal, .reveal-left, .reveal-right"
+    );
+
+
+if(
+    "IntersectionObserver"
+    in window
+){
+
+    const revealObserver =
+        new IntersectionObserver(
+            function(entries){
+
+                entries.forEach(
+                    function(entry){
+
+                        if(
+                            entry.isIntersecting
+                        ){
+
+                            entry.target
+                                .classList
+                                .add(
+                                    "visible"
+                                );
+
+
+                            revealObserver
+                                .unobserve(
+                                    entry.target
+                                );
+
+                        }
+
+                    }
+                );
+
+            },
+            {
+                threshold:.10,
+
+                rootMargin:
+                    "0px 0px -35px 0px"
+            }
+        );
+
+
+    revealElements.forEach(
+        function(element){
+
+            revealObserver.observe(
+                element
+            );
+
+        }
+    );
+
+}else{
+
+    revealElements.forEach(
+        function(element){
+
+            element.classList.add(
+                "visible"
+            );
+
+        }
+    );
+
+}
+
+
+
+/* =====================================================
+   PAGE BACKGROUND SPARKLES
+===================================================== */
+
+const sparkleLayer =
+    document.getElementById(
+        "sparkleLayer"
+    );
+
+
+const sparkleSymbols = [
+    "✦",
+    "✧",
+    "·"
+];
+
+
+for(let i = 0; i < 14; i++){
+
+    const sparkle =
+        document.createElement(
+            "span"
+        );
+
+
+    sparkle.className =
+        "floating-spark";
+
+
+    sparkle.textContent =
+        sparkleSymbols[
+            Math.floor(
+                Math.random() *
+                sparkleSymbols.length
+            )
+        ];
+
+
+    sparkle.style.left =
+        (Math.random() * 100)
+        + "%";
+
+
+    sparkle.style.fontSize =
+        (7 + Math.random() * 8)
+        + "px";
+
+
+    sparkle.style.animationDuration =
+        (13 + Math.random() * 13)
+        + "s";
+
+
+    sparkle.style.animationDelay =
+        (Math.random() * 8)
+        + "s";
+
+
+    sparkleLayer.appendChild(
+        sparkle
+    );
+
+}
+
+
+
+/* =====================================================
+   FINAL CONFETTI
+===================================================== */
+
+const finalSection =
+    document.getElementById(
+        "finalSection"
+    );
+
+
+const finalConfetti =
+    document.getElementById(
+        "finalConfetti"
+    );
+
+
+let confettiStarted =
+    false;
+
+
+
+function createFinalConfetti(){
+
+    if(confettiStarted){
+        return;
+    }
+
+
+    confettiStarted =
+        true;
+
+
+    const symbols = [
+        "✦",
+        "✧",
+        "•"
+    ];
+
+
+    for(let i = 0; i < 28; i++){
+
+        const piece =
+            document.createElement(
+                "span"
+            );
+
+
+        piece.className =
+            "confetti";
+
+
+        piece.textContent =
+            symbols[
+                Math.floor(
+                    Math.random() *
+                    symbols.length
+                )
+            ];
+
+
+        piece.style.left =
+            (4 + Math.random() * 92)
+            + "%";
+
+
+        piece.style.animationDuration =
+            (5 + Math.random() * 5)
+            + "s";
+
+
+        piece.style.animationDelay =
+            (Math.random() * 2.5)
+            + "s";
+
+
+        piece.style.fontSize =
+            (7 + Math.random() * 8)
+            + "px";
+
+
+        finalConfetti.appendChild(
+            piece
+        );
+
+    }
+
+}
+
+
+
+/* =====================================================
+   WATCH FINAL SECTION
+===================================================== */
+
+if(
+    "IntersectionObserver"
+    in window
+){
+
+    const finalObserver =
+        new IntersectionObserver(
+            function(entries){
+
+                entries.forEach(
+                    function(entry){
+
+                        if(
+                            entry.isIntersecting
+                        ){
+
+                            createFinalConfetti();
+
+                            finalObserver
+                                .disconnect();
+
+                        }
+
+                    }
+                );
+
+            },
+            {
+                threshold:.30
+            }
+        );
+
+
+    finalObserver.observe(
+        finalSection
+    );
+
+}
+
+
+
+/* =====================================================
+   ALWAYS OPEN FROM TOP
+===================================================== */
+
+window.addEventListener(
+    "load",
+    function(){
+
+        window.scrollTo(
+            0,
+            0
+        );
+
+    }
+);
+
+</script>
+
+</body>
+</html>
