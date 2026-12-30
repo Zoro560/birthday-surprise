@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fff1f4">
+<title>Malkin Ji, Maaf Kar Dijiye 🌹</title>
+<style>
+:root{--pink:#f7c9d4;--rose:#c94f70;--deep:#87334c;--ink:#49333a;--paper:#fffdfb}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;font-family:Georgia,"Times New Roman",serif;color:var(--ink);background:radial-gradient(circle at 15% 10%,#fff 0 10%,transparent 35%),linear-gradient(135deg,#fff0f3,#fce2e9 55%,#fff8f2);overflow-x:hidden}
+button{font:inherit}
+.screen{min-height:100svh;display:flex;align-items:center;justify-content:center;padding:24px 16px}
+.card{width:min(100%,520px);text-align:center;background:rgba(255,255,255,.82);border:1px solid rgba(201,79,112,.18);border-radius:28px;padding:clamp(22px,5vw,38px);box-shadow:0 18px 55px rgba(135,51,76,.13);backdrop-filter:blur(8px)}
+.flower-img{width:min(72%,290px);max-height:300px;object-fit:contain;border-radius:18px;display:block;margin:0 auto 18px}
+.kicker{font-family:Arial,sans-serif;text-transform:uppercase;letter-spacing:2px;font-size:11px;color:var(--rose);font-weight:700}
+h1{font-size:clamp(27px,7vw,40px);line-height:1.16;color:var(--deep);margin:10px 0 14px}
+.intro{font-size:clamp(17px,4.5vw,20px);line-height:1.55;margin:0 auto 24px;max-width:390px}
+.actions{display:flex;justify-content:center;align-items:center;gap:14px;flex-wrap:wrap;min-height:58px}
+.btn{border:0;border-radius:999px;padding:14px 23px;min-height:50px;font-family:Arial,sans-serif;font-weight:700;font-size:15px;cursor:pointer;box-shadow:0 8px 18px rgba(135,51,76,.14);transition:transform .18s,box-shadow .18s}
+.btn:active{transform:scale(.97)}
+.yes{background:linear-gradient(135deg,#d95f7e,#b83e60);color:white}
+.no{background:#fff;color:var(--deep);border:1px solid #e8aabb;position:relative;z-index:5;touch-action:none;user-select:none;-webkit-user-select:none}
+.hint{font:12px Arial,sans-serif;color:#9a6a78;margin:16px 0 0}
+#letterScreen{display:none;align-items:flex-start;padding-top:22px;padding-bottom:40px}
+.letter-wrap{width:min(100%,760px);margin:0 auto}
+.letter{background:var(--paper);border:1px solid #f0d8de;border-radius:18px;padding:clamp(22px,5vw,48px);box-shadow:0 18px 55px rgba(135,51,76,.12);position:relative}
+.letter:before{content:"";position:absolute;inset:10px;border:1px solid #f3e2e5;border-radius:12px;pointer-events:none}
+.letter-inner{position:relative}
+.letter-top{text-align:center;color:var(--rose);font-size:13px;letter-spacing:2px;text-transform:uppercase;margin:0 0 25px}
+.address{font-size:clamp(16px,4vw,18px);line-height:1.65;margin-bottom:24px}
+.subject{font-weight:700;color:var(--deep);font-size:clamp(17px,4.2vw,20px);line-height:1.5;padding:14px 16px;background:#fff1f4;border-left:4px solid var(--rose);border-radius:8px;margin:20px 0 24px}
+p{font-size:clamp(16px,3.9vw,18px);line-height:1.8;margin:0 0 17px;overflow-wrap:anywhere}
+.salutation{font-weight:700;color:var(--deep)}
+.signature{margin-top:26px;font-weight:700;color:var(--deep)}
+.end-note{text-align:center;color:#b04c69;font-size:13px;margin:24px 0 0}
+.music-pill{position:fixed;right:12px;bottom:12px;z-index:10;background:#fff;border:1px solid #f0cbd5;color:var(--deep);border-radius:999px;padding:10px 14px;font:12px Arial,sans-serif;box-shadow:0 6px 20px #87334c20;display:none}
+.music-pill button{border:0;background:none;color:inherit;font-weight:700;cursor:pointer;padding:0 0 0 5px}
+@media(max-width:600px){
+  body{min-height:100dvh}
+  .screen{min-height:100dvh;padding:16px 12px}
+  .card{width:100%;max-width:440px;padding:22px 18px 24px;border-radius:24px}
+  .flower-img{width:min(72vw,250px);max-height:32dvh;margin:0 auto 12px}
+  .kicker{font-size:10px;letter-spacing:1.7px}
+  h1{font-size:clamp(27px,8vw,36px);margin:8px 0 10px}
+  .intro{font-size:clamp(16px,4.6vw,19px);line-height:1.45;margin:0 auto 18px}
+  .actions{gap:10px;min-height:54px;flex-wrap:nowrap}
+  .btn{min-height:48px;padding:13px 16px;font-size:14px;white-space:nowrap}
+  .hint{font-size:11px;line-height:1.45;margin-top:13px}
+  #letterScreen{padding:12px 10px 30px;align-items:flex-start}
+  .letter-wrap{width:100%;max-width:100%}
+  .letter{padding:24px 19px;border-radius:14px}
+  .letter:before{inset:6px;border-radius:10px}
+  .letter-top{font-size:11px;letter-spacing:1.5px;margin-bottom:20px}
+  .address{font-size:15px;line-height:1.55;margin-bottom:18px}
+  .subject{font-size:16px;padding:12px;margin:16px 0 19px}
+  p{font-size:15.5px;line-height:1.72;margin-bottom:15px}
+  .music-pill{right:10px;bottom:10px;padding:9px 12px}
+}
+@media(max-width:360px){
+  .card{padding:18px 13px 20px}
+  .flower-img{width:min(68vw,210px);max-height:29dvh}
+  .actions{gap:7px}
+  .btn{padding:12px 12px;font-size:13px}
+  .letter{padding:21px 15px}
+  p{font-size:15px;line-height:1.68}
+}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<section class="screen" id="welcomeScreen">
+  <div class="card">
+    <div class="kicker">Ek chhoti si guzarish</div>
+    <img class="flower-img" src="assets/flowers.webp" alt="Aapke liye laal gulaabon ka bouquet">
+    <h1>Malkin Ji 🌹</h1>
+    <p class="intro">Ye liye aapke liye flowers aur kal ke liye sorry… maaf kar dijiye.</p>
+    <div class="actions" id="actions">
+      <button class="btn yes" id="yesBtn">Jao maaf kiya</button>
+      <button class="btn no" id="noBtn" type="button">Nahi</button>
+    </div>
+    <p class="hint">Ek button par bharosa hai… doosra bas nakhre kar raha hai. 😅</p>
+  </div>
+</section>
+
+<section class="screen" id="letterScreen">
+  <div class="letter-wrap">
+    <article class="letter">
+      <div class="letter-inner">
+        <div class="letter-top">Ek maafi patra, dil se</div>
+        <div class="address">
+          <strong>To,</strong><br>
+          The Malkin Ji<br>
+          Dil Ki Gali Ke Chorahe Par Ka Majnu<br>
+          School No. 143
+        </div>
+        <div class="subject">Subject: Kal ke liye maafi ke liye prarthana patra</div>
+        <p class="salutation">Malkin Ji,</p>
+        <p>I have to say ki main kal ke liye maafi maangna chahta hoon. I'm sorry, Malkin Ji. Kal main samajh nahi paa raha tha ki kya bolun, isliye kuch bhi bol diya. Isliye main maafi maangna chahta hoon.</p>
+        <p>Main jaanta hoon aur maanta hoon ki main ek number ka pagal, bewakoof, nasamajh, nakara, nikamma, jaahil, battameez aur gira hua shakhs hoon. Isliye main apni kal ki baaton ke liye tahe dil se maafi maangta hoon.</p>
+        <p>Aur meri taraf se ye wada hai ki main aapko next month hi 2 gifts dunga, bina bole, pakka!</p>
+        <p>Please maaf kar dijiye. Aur is bachche ka sar kahin pata chale, aap sar fodne jao aur main khatam ho gaya, fir kaun aapko gift dega? Kaun aapko pareshan karega? Isliye sar mat fodna.</p>
+        <p>Par haan, ghussa ya thappad maar sakti ho aap, sar mein na dikkat hogi, case ho jayega. Matlab dhamki nahi de raha hoon, bata raha hoon. Kahin galat lag gaya aapko toh main toh fir gaya. Isliye maaf kar dijiye.</p>
+        <p>Aur aapke liye gifts and chocolate meri taraf se muft, muft, muft! Matlab main pakka promise karta hoon.</p>
+        <p>And I am really, really sorry. Maaf kar dijiye.</p>
+        <p>Sorry, sorry, sorry, sorry, sorry, sorry, sorry, sorry, sorry, sorry, sorry, sorry, sorry, sorry, sorry, sorry, sorry, sorry, sorry, sorry, sorry, sorry, sorry, sorry, sorry, sorry, sorry, sorry, sorry, sorry, sorry, sorry, sorry, sorry, sorry, sorry, sorry, sorry, sorry, sorry, sorry, sorry, sorry, sorry, sorry, sorry, sorry, sorry, sorry, sorry, sorry, sorry, sorry, sorry, sorry, sorry, sorry, sorry, sorry, sorry, sorry, sorry.</p>
+        <p>Maafi ki guarantee main leta hoon ki aage se aisa nahi hoga. Pakka! Aap kar lena, par main maanta rahunga. Pakka promise, sachcha wala!</p>
+        <p><strong>Dhanyawad.</strong></p>
+        <p class="signature">Aapka Agyakari,<br>Gulam</p>
+        <div class="end-note">🌹 Maafi patra samaapt 🌹</div>
+      </div>
+    </article>
+  </div>
+</section>
+</main>
+
+<audio id="bgMusic" src="assets/teenage-dream.mp3" preload="auto" loop></audio>
+<div class="music-pill" id="musicPill">♪ Music <button id="musicToggle" type="button">Pause</button></div>
+<script>
+const music = document.getElementById('bgMusic');
+const welcome = document.getElementById('welcomeScreen');
+const letter = document.getElementById('letterScreen');
+const yes = document.getElementById('yesBtn');
+const no = document.getElementById('noBtn');
+const pill = document.getElementById('musicPill');
+const toggle = document.getElementById('musicToggle');
+let musicStarted = false;
+music.volume = 0.15; // Background music at 15% volume
+music.muted = false;
+
+async function startMusic(){
+  if(musicStarted && !music.paused) return;
+  try{
+    music.volume = 0.15;
+    await music.play();
+    musicStarted = true;
+    pill.style.display = 'block';
+    toggle.textContent = 'Pause';
+  }catch(e){
+    // Mobile browsers may block autoplay until a real user gesture.
+    // Keep the global gesture listeners active so any screen touch can start it.
+  }
+}
+window.addEventListener('load', startMusic);
+window.addEventListener('pageshow', startMusic);
+document.addEventListener('touchstart', startMusic, {passive:true});
+document.addEventListener('pointerdown', startMusic, {passive:true});
+document.addEventListener('click', startMusic, {passive:true});
+
+yes.addEventListener('click', ()=>{
+  startMusic();
+  welcome.style.display = 'none';
+  letter.style.display = 'flex';
+  window.scrollTo({top:0,behavior:'instant'});
+  if(musicStarted) pill.style.display = 'block';
+});
+
+function moveNoButton(){
+  const margin = 12;
+  const rect = no.getBoundingClientRect();
+  const vv = window.visualViewport;
+  const viewportW = vv ? vv.width : document.documentElement.clientWidth;
+  const viewportH = vv ? vv.height : window.innerHeight;
+  const maxX = Math.max(margin, viewportW - rect.width - margin);
+  const maxY = Math.max(margin, viewportH - rect.height - margin);
+  let x = margin + Math.random() * Math.max(1, maxX - margin);
+  let y = margin + Math.random() * Math.max(1, maxY - margin);
+
+  // Keep the moving button clearly visible and move it far enough to notice.
+  if (Math.abs(x - rect.left) < 100 && Math.abs(y - rect.top) < 65) {
+    x = rect.left < viewportW / 2 ? maxX : margin;
+    y = rect.top < viewportH / 2 ? maxY : margin;
+  }
+  no.style.position = 'fixed';
+  no.style.left = Math.max(margin, Math.min(maxX, x)) + 'px';
+  no.style.top = Math.max(margin, Math.min(maxY, y)) + 'px';
+  no.style.zIndex = '9999';
+}
+no.addEventListener('pointerenter', (e)=>{
+  if(e.pointerType === 'mouse') moveNoButton();
+});
+no.addEventListener('pointerdown', (e)=>{
+  e.preventDefault();
+  moveNoButton();
+}, {passive:false});
+no.addEventListener('touchstart', (e)=>{
+  e.preventDefault();
+  moveNoButton();
+}, {passive:false});
+no.addEventListener('click', (e)=>{
+  e.preventDefault();
+  moveNoButton();
+});
+no.addEventListener('focus', moveNoButton);
+window.addEventListener('resize', ()=>{
+  if(no.style.position === 'fixed') moveNoButton();
+});
+if(window.visualViewport){
+  window.visualViewport.addEventListener('resize', ()=>{
+    if(no.style.position === 'fixed') moveNoButton();
+  });
+}
+toggle.addEventListener('click', async ()=>{
+  if(music.paused){
+    try{await music.play();toggle.textContent='Pause';}catch(e){}
+  }else{
+    music.pause();toggle.textContent='Play';
+  }
+});
+</script>
+</body>
+</html>
